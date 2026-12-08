@@ -1,12 +1,5 @@
 [
   {
-    "id": "1796736615464_12",
-    "title": "ConfigsHUB #12",
-    "config": "vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?&security=false&fp=chrome&type=tcp&headerType=none&path=%2F#[🇩🇪]t.me/ConfigsHub",
-    "ts": 1796736615.4648664,
-    "created_at": "2026-12-08 17:00"
-  },
-  {
     "id": "1796736681809_13",
     "title": "ConfigsHUB #13",
     "config": "vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@dl.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dl.plumstatic.com#[🇬🇧]t.me/ConfigsHub",
@@ -579,5 +572,33 @@
     "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0%3D@8.209.65.214:443#[🇩🇪]t.me/ConfigsHub",
     "ts": 1796740169.3652132,
     "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740234933_83",
+    "title": "ConfigsHUB #83",
+    "config": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@141.98.101.178:443#[🇬🇧]t.me/ConfigsHub",
+    "ts": 1796740234.9337578,
+    "created_at": "2026-12-08 18:00"
+  },
+  {
+    "id": "1796740234933_84",
+    "title": "ConfigsHUB #84",
+    "config": "vmess://eyJhZGQiOiAiZGFzaGJvYXJkLm5peHptYXJrZXQudG9wIiwgImlkIjogIjdkNWE2OTc5LWVmMDktNDY4YS04NDdiLWVkZTE3Y2YzOTU1MyIsICJuZXQiOiAidGNwIiwgInBvcnQiOiAxNjgwMywgInBzIjogW/Cfj4FddC5tZS9Db25maWdzSHViIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==",
+    "ts": 1796740234.9337578,
+    "created_at": "2026-12-08 18:00"
+  },
+  {
+    "id": "1796740234933_85",
+    "title": "ConfigsHUB #85",
+    "config": "vless://525d0004-f81a-49bb-bfab-4fe8e1a8b1ae@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#[🇹🇷]t.me/ConfigsHub",
+    "ts": 1796740234.9337578,
+    "created_at": "2026-12-08 18:00"
+  },
+  {
+    "id": "1796740234933_86",
+    "title": "ConfigsHUB #86",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#[🇳🇱]t.me/ConfigsHub",
+    "ts": 1796740234.9337578,
+    "created_at": "2026-12-08 18:00"
   }
 ]
