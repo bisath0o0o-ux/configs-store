@@ -1,82 +1,5 @@
 [
   {
-    "id": "1796736550094_1",
-    "title": "ConfigsHUB #1",
-    "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiW/Cfh7rwn4e4XXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_2",
-    "title": "ConfigsHUB #2",
-    "config": "vless://618f55cd-951d-411e-aa0f-ef8adc64930b@48.103.230.97:443?mode=auto&path=%2Fcad680c5189a&security=reality&encryption=none&pbk=ZtrUOs7AikUb1_gI96Uq-HWI8OQZ7CpHSdToiNQd1gI&type=xhttp&sni=24ac4cx.pl11.hopnode.icu&sid=9e339e36ffb292aa#[🇳🇱]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_3",
-    "title": "ConfigsHUB #3",
-    "config": "vless://9884d353-80c3-4576-91b2-423b76e9882e@videouploader.samdownloadwr.ir:2053?mode=auto&path=%2Fdownload&security=reality&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%7D&pbk=Aw5kVhA8WDNKyYleQ0r6fU_XDcivrjaMHZTJDvXi9Rs&host=google.com&fp=chrome&type=xhttp&sni=google.com&sid=43518bdfc9ea8bfe#[🇮🇷]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_4",
-    "title": "ConfigsHUB #4",
-    "config": "vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@150.251.143.236:4443?encryption=none&fp=&host=150.251.143.236&mode=auto&path=/&pbk=LD5mISTIXO3Nk7nLqkjkP7L7P65mppXoMoewiWNwE3g&security=reality&sid=63&sni=oxaeprivett.ru&type=xhttp#[🇳🇱]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_5",
-    "title": "ConfigsHUB #5",
-    "config": "vless://d5b9b669-40f8-4cbb-9920-073e63301391@177.1.189.70:2083?security=reality&encryption=none&pbk=y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ams.shelter-vpn.site&sid=19e7c4a5b3d2f841#[🇳🇱]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_6",
-    "title": "ConfigsHUB #6",
-    "config": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#[🇰🇿]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_7",
-    "title": "ConfigsHUB #7",
-    "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#[🇮🇹]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_8",
-    "title": "ConfigsHUB #8",
-    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#[🇨🇭]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_9",
-    "title": "ConfigsHUB #9",
-    "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.245.180.177:443#[🇩🇪]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_10",
-    "title": "ConfigsHUB #10",
-    "config": "vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#[🇮🇷]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
-    "id": "1796736550094_11",
-    "title": "ConfigsHUB #11",
-    "config": "vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#[🇳🇱]t.me/ConfigsHub",
-    "ts": 1796736550.0942576,
-    "created_at": "2026-12-08 16:59"
-  },
-  {
     "id": "1796736615464_12",
     "title": "ConfigsHUB #12",
     "config": "vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?&security=false&fp=chrome&type=tcp&headerType=none&path=%2F#[🇩🇪]t.me/ConfigsHub",
@@ -565,5 +488,96 @@
     "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvP1RFTEVHUkFNLS1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwb3J0IjoiMTI3MCIsInBzIjoiW/Cfh6bwn4e5XXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
     "ts": 1796739977.8822002,
     "created_at": "2026-12-08 17:56"
+  },
+  {
+    "id": "1796740169365_71",
+    "title": "ConfigsHUB #71",
+    "config": "vless://921b248d-f094-4a59-a794-cdbab080c26a@199.232.78.159:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=canoijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_72",
+    "title": "ConfigsHUB #72",
+    "config": "vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@91.107.185.86:16893?security=reality&encryption=none&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=849711f2b99d1176#[🇩🇪]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_73",
+    "title": "ConfigsHUB #73",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@leviko-fr9023.shopingggg.ir:443#[🇫🇷]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_74",
+    "title": "ConfigsHUB #74",
+    "config": "vless://23330bd9-62f9-0001-b0a2-41c7951bb51b@178.254.168.56:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&security=reality&sid=1c3e8241a8743df9&sni=brointelengence.com&type=tcp#[🇳🇱]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_75",
+    "title": "ConfigsHUB #75",
+    "config": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.237:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#[🇰🇿]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_76",
+    "title": "ConfigsHUB #76",
+    "config": "vless://82325aab-fefa-4af2-9977-2ac1a9c32144@render.com:443?alpn=h2&fp=chrome&type=xhttp&sni=uk-tunned.nexavps.ir&mode=packet-up&path=%2Fxh&security=tls&encryption=mlkem768x25519plus.native.0rtt.Qj4JW1rSiOMfJjdlSX5r3uzv4Axf2DsLt5wP1YmSYhI&extra=%7B%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%7D%7D&insecure=0&host=uk-tunned.nexavps.ir&allowInsecure=0&flow=xtls-rprx-vision#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_77",
+    "title": "ConfigsHUB #77",
+    "config": "vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@nl-egl-1.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#[🇳🇱]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_78",
+    "title": "ConfigsHUB #78",
+    "config": "vless://82325aab-fefa-4af2-9977-2ac1a9c32144@uk-tunned.nexavps.ir:443?alpn=h2&fp=chrome&type=xhttp&sni=uk-tunned.nexavps.ir&mode=packet-up&path=%2Fxh&security=tls&encryption=mlkem768x25519plus.native.0rtt.Qj4JW1rSiOMfJjdlSX5r3uzv4Axf2DsLt5wP1YmSYhI&extra=%7B%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%7D%7D&insecure=0&host=uk-tunned.nexavps.ir&allowInsecure=0&flow=xtls-rprx-vision#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_79",
+    "title": "ConfigsHUB #79",
+    "config": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@portal-usa.peregrine-sub.net:25037?security=reality&encryption=none&pbk=m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=portal-usa.peregrine-sub.net&sid=c25cd373738c2b47#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_80",
+    "title": "ConfigsHUB #80",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5Y25OQ3JReXNhTkVMc3JFNm9MM0hGV1JhSmVWZnlVWQ%3D%3D@157.180.117.29:51011#[🇫🇮]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_81",
+    "title": "ConfigsHUB #81",
+    "config": "vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@de-fra-2.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#[🇩🇪]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_82",
+    "title": "ConfigsHUB #82",
+    "config": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206cVcrRzR3a2EwWnhPaGRzK3VkT1ZqTHMyWUJPanBOWWJFWkY4NmRuc0ZmYz06ZG14a2FzYjcxeHladlU4TytOREVNcFh5SzJhcy9QMnk0Q2tIQkFYY2tiST0%3D@46.225.191.218:12882#[🇩🇪]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
+  },
+  {
+    "id": "1796740169365_83",
+    "title": "ConfigsHUB #83",
+    "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0%3D@8.209.65.214:443#[🇩🇪]t.me/ConfigsHub",
+    "ts": 1796740169.3652132,
+    "created_at": "2026-12-08 17:59"
   }
 ]
