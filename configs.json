@@ -445,5 +445,54 @@
     "config": "vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#[🇹🇷]t.me/ConfigsHub",
     "ts": 1796725755.7197833,
     "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725823122_66",
+    "title": "ConfigsHUB #66",
+    "config": "vmess://eyJhZGQiOiAiMTM0LjE5NS4xOTYuMjExIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjE4MDAwIiwgInBzIjogW/Cfj4FddC5tZS9Db25maWdzSHViIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIiIsICJ2IjogIjIifQ==",
+    "ts": 1796725823.1226034,
+    "created_at": "2026-12-08 14:00"
+  },
+  {
+    "id": "1796725823122_67",
+    "title": "ConfigsHUB #67",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ@108.181.88.2:443#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796725823.1226034,
+    "created_at": "2026-12-08 14:00"
+  },
+  {
+    "id": "1796725823122_68",
+    "title": "ConfigsHUB #68",
+    "config": "vmess://eyJhZGQiOiAiMzguMTI4LjY2LjIxMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIxMjcwIiwgInBzIjogW/Cfj4FddC5tZS9Db25maWdzSHViIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiJ9",
+    "ts": 1796725823.1226034,
+    "created_at": "2026-12-08 14:00"
+  },
+  {
+    "id": "1796725823122_69",
+    "title": "ConfigsHUB #69",
+    "config": "vmess://eyJhZGQiOiAiMzguNjQuMTM4LjE4NyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIxMjcwIiwgInBzIjogW/Cfj4FddC5tZS9Db25maWdzSHViIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiJ9",
+    "ts": 1796725823.1226034,
+    "created_at": "2026-12-08 14:00"
+  },
+  {
+    "id": "1796725823122_70",
+    "title": "ConfigsHUB #70",
+    "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796725823.1226034,
+    "created_at": "2026-12-08 14:00"
+  },
+  {
+    "id": "1796725823122_71",
+    "title": "ConfigsHUB #71",
+    "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.138:19999#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796725823.1226034,
+    "created_at": "2026-12-08 14:00"
+  },
+  {
+    "id": "1796725823122_72",
+    "title": "ConfigsHUB #72",
+    "config": "vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=aws.amazon.com&alpn=networld_vpn-channel&fp=chrome&security=reality&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&sid=#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796725823.1226034,
+    "created_at": "2026-12-08 14:00"
   }
 ]
