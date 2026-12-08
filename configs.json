@@ -326,5 +326,47 @@
     "config": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@leviko-gb4611.shopingggg.ir:443#[🇬🇧]t.me/ConfigsHub",
     "ts": 1796724841.0929377,
     "created_at": "2026-12-08 13:44"
+  },
+  {
+    "id": "1796724910452_49",
+    "title": "ConfigsHUB #49",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.202:8080#[🇳🇱]t.me/ConfigsHub",
+    "ts": 1796724910.452134,
+    "created_at": "2026-12-08 13:45"
+  },
+  {
+    "id": "1796724910452_50",
+    "title": "ConfigsHUB #50",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.182:8080#[🇳🇱]t.me/ConfigsHub",
+    "ts": 1796724910.452134,
+    "created_at": "2026-12-08 13:45"
+  },
+  {
+    "id": "1796724910452_51",
+    "title": "ConfigsHUB #51",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#[🇳🇱]t.me/ConfigsHub",
+    "ts": 1796724910.452134,
+    "created_at": "2026-12-08 13:45"
+  },
+  {
+    "id": "1796724910452_52",
+    "title": "ConfigsHUB #52",
+    "config": "vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&allowInsecure=0&sni=voucherportal.cleanfoodshop.org#[🇩🇪]t.me/ConfigsHub",
+    "ts": 1796724910.452134,
+    "created_at": "2026-12-08 13:45"
+  },
+  {
+    "id": "1796724910452_53",
+    "title": "ConfigsHUB #53",
+    "config": "vless://b6518e4f-06ed-427e-a0b6-07fef349f625@hostelers-vocatives.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=rss.worldoftanks.eu#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796724910.452134,
+    "created_at": "2026-12-08 13:45"
+  },
+  {
+    "id": "1796724910452_54",
+    "title": "ConfigsHUB #54",
+    "config": "vless://b6518e4f-06ed-427e-a0b6-07fef349f625@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=rss.worldoftanks.eu#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796724910.452134,
+    "created_at": "2026-12-08 13:45"
   }
 ]
