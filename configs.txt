@@ -5,3 +5,5 @@ vless://bfb5689c-90f4-4a0e-99fb-5f44f4faca92@78.159.245.117:40443?security=reali
 vless://a4b069f8-c87a-424a-a196-46743963f06c@85.137.249.92:443?mode=stream-one&path=%2Fv2%#[🇬🇧]t.me/ConfigsHub
 vless://bf30d68e-304a-4b7e-94bd-a8cfeb19402c@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&sni=dl.google.com&type=tcp&flow=xtls-rprx-vision&fp=chrome&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI#[🇺🇸]t.me/ConfigsHub
 vless://0e1901cc-77b0-4415-b17f-bb2cc45a9a4b@tre.cryo-networks.com:80?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.LsZcpRAWlPNoSYLF2IEn7Tx5uto_LfMrZtYJT5HAmAc&host=tgju.org&headerType=http&type=tcp#[🇩🇪]t.me/ConfigsHub
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.40.57.135:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[🇺🇸]t.me/ConfigsHub
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#[🇵🇱]t.me/ConfigsHub
