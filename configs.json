@@ -368,5 +368,82 @@
     "config": "vless://b6518e4f-06ed-427e-a0b6-07fef349f625@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=rss.worldoftanks.eu#[🇺🇸]t.me/ConfigsHub",
     "ts": 1796724910.452134,
     "created_at": "2026-12-08 13:45"
+  },
+  {
+    "id": "1796725755719_55",
+    "title": "ConfigsHUB #55",
+    "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0%3D@15.188.78.80:443#[🇫🇷]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_56",
+    "title": "ConfigsHUB #56",
+    "config": "vless://b6518e4f-06ed-427e-a0b6-07fef349f625@#[🇩🇪]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_57",
+    "title": "ConfigsHUB #57",
+    "config": "vless://93fff543-82f3-4cf2-a7be-e86fee09711d@194.116.236.18:443?security=reality&encryption=none&pbk=bdyH-J_6-eZzTVT0NDIaGQ1Zkq_WWLXG_0LnZnSRiwU&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com&sid=6901dbd2#[🇹🇷]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_58",
+    "title": "ConfigsHUB #58",
+    "config": "vless://17603dd3-1a22-4932-82f5-43d0489fc6be@trt5.mobileemdad.top:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=trt5.mobileemdad.top#[🇮🇷]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_59",
+    "title": "ConfigsHUB #59",
+    "config": "vless://506a74ab-f9d0-411a-a788-1d8769dfe1fd@ml1.qazrel.ir:2083?security=reality&encryption=mlkem768x25519plus.native.0rtt.kv7AcRgPNeZwX1BjWRHuDepoERVu6l95xEuVK4wPNQs&pbk=9opA4KwCnwrkHx6GZayvLtm6LtMuLwY_B-NvsMU0cxY&host=ml1.abrsabz.ir&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=speed.cloudflare.com&sid=c43fdefc0bba1997#[🇮🇷]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_60",
+    "title": "ConfigsHUB #60",
+    "config": "vless://805176fb-9aef-4dd9-88de-ffa8d66d7b83@areal1.greewebservices.ir:2425?security=reality&encryption=none&pbk=MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#[🇧🇬]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_61",
+    "title": "ConfigsHUB #61",
+    "config": "vless://b8855c69-2d8f-4e44-97a1-064ce80192d3@login.arakphone.ir:8547?security=reality&encryption=mlkem768x25519plus.native.0rtt.SncqTa8wSYn_1uP_-B5yuZsqgOkSabfQSilWroEI5nE&pbk=DTa5gT2IhPihuppmXCeEOjwJ9-rukvpZvL5ocj7b0Wg&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=7ae4a56aa135b02e#[🇮🇷]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_62",
+    "title": "ConfigsHUB #62",
+    "config": "vless://edc2eab1-0fd6-4d8c-948e-37a4348ee2e4@91.98.97.161:48544?security=none&encryption=mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg&headerType=none&type=tcp#[🇩🇪]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_63",
+    "title": "ConfigsHUB #63",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZWw3dnhjbzZlNzQyazl5@15.235.121.109:8080#[🇨🇦]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_64",
+    "title": "ConfigsHUB #64",
+    "config": "vless://c8cd6460-ca0d-4d73-875b-abf6e7cf436e@mild-wolf.nyc.boxd.sh:443?path=%2Fapi&security=tls&alpn=h2&encryption=none&insecure=0&host=mild-wolf.nyc.boxd.sh&fp=chrome&type=ws&allowInsecure=0&sni=mild-wolf.nyc.boxd.sh#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
+  },
+  {
+    "id": "1796725755719_65",
+    "title": "ConfigsHUB #65",
+    "config": "vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#[🇹🇷]t.me/ConfigsHub",
+    "ts": 1796725755.7197833,
+    "created_at": "2026-12-08 13:59"
   }
 ]
