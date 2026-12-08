@@ -551,5 +551,33 @@
     "config": "vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@4263735de24626gem.garluma.ir:3393?security=reality&encryption=none&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9791feaccc1ca4d8#[🇩🇪]t.me/ConfigsHub",
     "ts": 1796741151.9460607,
     "created_at": "2026-12-08 18:15"
+  },
+  {
+    "id": "1796741277768_80",
+    "title": "ConfigsHUB #80",
+    "config": "trojan://humanity@188.114.97.6:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#[🇨🇦]t.me/ConfigsHub",
+    "ts": 1796741277.7684586,
+    "created_at": "2026-12-08 18:17"
+  },
+  {
+    "id": "1796741277768_81",
+    "title": "ConfigsHUB #81",
+    "config": "vless://4fdec620-73bb-40a7-a8d5-2570a59f1832@45.197.134.49:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=storage.yandex.net&pbk=8qHRGcCezzSu4S-Cz9l19BNRLWm4MkaSwZV3dNrLEwc&sid=d515d6cfdfe60b02&type=tcp&headerType=none@ThePackageCom#[🇳🇱]t.me/ConfigsHub",
+    "ts": 1796741277.7684586,
+    "created_at": "2026-12-08 18:17"
+  },
+  {
+    "id": "1796741277768_82",
+    "title": "ConfigsHUB #82",
+    "config": "vless://e82fb509-5254-438d-a724-cbc2c8e79adc@dankje-up.mycarservhpdd10.ir:63969?mode=auto&path=%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.JT8OuRFRJgXrh_Oto5CPrvMMMiA7rFuXu62seaSTzF8&pbk=_mUohWR7mC1fMZxmRVEIXanVeJEpMg61JSy2XljtXiQ&fp=chrome&type=xhttp&sni=www.icloud.com&sid=b49d36bc2b688e9a#[🇳🇱]t.me/ConfigsHub",
+    "ts": 1796741277.7684586,
+    "created_at": "2026-12-08 18:17"
+  },
+  {
+    "id": "1796741277768_83",
+    "title": "ConfigsHUB #83",
+    "config": "vless://b6e2d64d-eb01-cca7-438c-64e1b3bf4c1a@lu1.hyperlinklt.com:11219?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=lu1.hyperlinklt.com#[🇮🇷]t.me/ConfigsHub",
+    "ts": 1796741277.7684586,
+    "created_at": "2026-12-08 18:17"
   }
 ]
