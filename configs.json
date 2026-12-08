@@ -52,5 +52,61 @@
     "title": "ConfigsHUB #9",
     "config": "vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#[🇵🇱]t.me/ConfigsHub",
     "created_at": "2026-12-08 13:15"
+  },
+  {
+    "id": "1796723926960_10",
+    "title": "ConfigsHUB #10",
+    "config": "vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?path=%2Fws%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&type=ws&allowInsecure=0&sni=data.plumstatic.com#[🇨🇦]t.me/ConfigsHub",
+    "ts": 1796723926.9608347,
+    "created_at": "2026-12-08 13:28"
+  },
+  {
+    "id": "1796723926960_11",
+    "title": "ConfigsHUB #11",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.210:8080#[🇳🇱]t.me/ConfigsHub",
+    "ts": 1796723926.9608347,
+    "created_at": "2026-12-08 13:28"
+  },
+  {
+    "id": "1796723926960_12",
+    "title": "ConfigsHUB #12",
+    "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#[🇮🇹]t.me/ConfigsHub",
+    "ts": 1796723926.9608347,
+    "created_at": "2026-12-08 13:28"
+  },
+  {
+    "id": "1796723926960_13",
+    "title": "ConfigsHUB #13",
+    "config": "vmess://eyJhZGQiOiI5MS45OS43Mi4yMDUiLCJhaWQiOiIwIiwiYWxwbiI6ImgyLGh0dHAvMS4xIiwiZnAiOiIiLCJob3N0Ijoic2Nob2xhci5nb29nbGUuY29tIiwiaWQiOiIzNjIyZmEzNC0yNDY4LTQzMzUtYmU2Ni01YmVmYzIwZGRlZTAiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ4aHR0cCIsInBhdGgiOiIvP2VkXHUwMDNkMjU2MCIsInBvcnQiOiIyODUiLCJwcyI6Ilvwn4ep8J+Hql10Lm1lL0NvbmZpZ3NIdWIiLCJzY3kiOiJhdXRvIiwic25pIjoiYXN1cy1yb2dzdHJpeC5zaW1wcm9vbmxpbmUuYml6LnRyIiwidGxzIjoidGxzIiwidHlwZSI6ImF1dG8iLCJ2IjoiMiJ9",
+    "ts": 1796723926.9608347,
+    "created_at": "2026-12-08 13:28"
+  },
+  {
+    "id": "1796723926960_14",
+    "title": "ConfigsHUB #14",
+    "config": "vless://ad314faa-4153-4f50-9165-be9ba738bb1e@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#[🇹🇷]t.me/ConfigsHub",
+    "ts": 1796723926.9608347,
+    "created_at": "2026-12-08 13:28"
+  },
+  {
+    "id": "1796723926960_15",
+    "title": "ConfigsHUB #15",
+    "config": "vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=img.recipedaily.site#[🇮🇹]t.me/ConfigsHub",
+    "ts": 1796723926.9608347,
+    "created_at": "2026-12-08 13:28"
+  },
+  {
+    "id": "1796723926960_16",
+    "title": "ConfigsHUB #16",
+    "config": "vless://a4b069f8-c87a-424a-a196-46743963f06c@85.137.249.92:443?mode=stream-one&path=%2Fv2%2Fconfig%2Fsync%2F%3F%40MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI%3Fed%3D2048&security=reality&encryption=none&pbk=8ySyDJeaCzaicFw-as_ifI-bIwhtZVW4s9GWPmkg_DQ&host=big2.monitoring-msk.ru&fp=firefox&type=xhttp&sni=big2.monitoring-msk.ru#[🇬🇧]t.me/ConfigsHub",
+    "ts": 1796723926.9608347,
+    "created_at": "2026-12-08 13:28"
+  },
+  {
+    "id": "1796723926960_17",
+    "title": "ConfigsHUB #17",
+    "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.72:443?path=%2Ftyxyws&security=tls&encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22delays%22%3A%5B%220%22%5D%2C%22maxSplit%22%3A%220%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22delays%22%3A%5B%221%22%5D%2C%22maxSplit%22%3A%2211%22%7D%7D%5D%7D&insecure=0&host=jp3.yohototo.top&fp=unsafe&type=ws&allowInsecure=0&sni=jp3.yohototo.top#[🇺🇸]t.me/ConfigsHub",
+    "ts": 1796723926.9608347,
+    "created_at": "2026-12-08 13:28"
   }
 ]
